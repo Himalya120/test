@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" fill="none">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f4b"/>
+      <stop offset="0.5" stop-color="#16358a"/>
+      <stop offset="1" stop-color="#0b1f4b"/>
+    </linearGradient>
+    <linearGradient id="pane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe7ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4f8dff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4f8dff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="star8">
+      <rect x="-26" y="-26" width="52" height="52" rx="3"/>
+      <rect x="-26" y="-26" width="52" height="52" rx="3" transform="rotate(45)"/>
+    </g>
+    <g id="octa">
+      <polygon points="16,-40 40,-16 40,16 16,40 -16,40 -40,16 -40,-16 -16,-40" fill="url(#pane)" stroke="#0b1f4b" stroke-width="5" stroke-linejoin="round"/>
+      <polygon points="12,-30 30,-12 30,12 12,30 -12,30 -30,12 -30,-12 -12,-30" fill="none" stroke="#7ea6ff" stroke-width="1.5" opacity="0.7"/>
+    </g>
+  </defs>
+
+  <!-- glow behind -->
+  <ellipse cx="210" cy="280" rx="250" ry="310" fill="url(#glow)"/>
+
+  <!-- outer frame -->
+  <rect x="8" y="8" width="404" height="544" rx="22" fill="url(#frame)" stroke="#3b6ff0" stroke-width="3"/>
+  <rect x="24" y="24" width="372" height="512" rx="14" fill="#eef3ff" stroke="#5b8cf5" stroke-width="2"/>
+
+  <!-- subtle lattice diagonals -->
+  <g stroke="#9db9f2" stroke-width="1.2" opacity="0.65">
+    <path d="M24 24l372 512M396 24L24 536M210 24v512M24 280h372"/>
+  </g>
+
+  <!-- panes: 3 x 4 -->
+  <g>
+    <use href="#octa" x="90" y="92"/>
+    <use href="#octa" x="210" y="92"/>
+    <use href="#octa" x="330" y="92"/>
+    <use href="#octa" x="90" y="217"/>
+    <use href="#octa" x="330" y="217"/>
+    <use href="#octa" x="90" y="342"/>
+    <use href="#octa" x="330" y="342"/>
+    <use href="#octa" x="90" y="467"/>
+    <use href="#octa" x="210" y="467"/>
+    <use href="#octa" x="330" y="467"/>
+  </g>
+
+  <!-- central big red star -->
+  <g transform="translate(210 279.5)">
+    <use href="#star8" fill="#e23b3b" stroke="#0b1f4b" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="-15" y="-15" width="30" height="30" rx="3" fill="#e23b3b" stroke="#0b1f4b" stroke-width="4"/>
+    <rect x="-15" y="-15" width="30" height="30" rx="3" fill="#e23b3b" stroke="#0b1f4b" stroke-width="4" transform="rotate(45)"/>
+    <circle r="11" fill="#ff6b6b"/>
+  </g>
+
+  <!-- amber stars (top / bottom rows) -->
+  <g fill="#f5a524" stroke="#0b1f4b" stroke-width="4" stroke-linejoin="round">
+    <use href="#star8" x="90" y="154.5" transform="translate(90 154.5) scale(.72) translate(-90 -154.5)"/>
+    <use href="#star8" x="330" y="154.5" transform="translate(330 154.5) scale(.72) translate(-330 -154.5)"/>
+    <use href="#star8" x="90" y="404.5" transform="translate(90 404.5) scale(.72) translate(-90 -404.5)"/>
+    <use href="#star8" x="330" y="404.5" transform="translate(330 404.5) scale(.72) translate(-330 -404.5)"/>
+  </g>
+
+  <!-- green stars (sides) -->
+  <g fill="#17a673" stroke="#0b1f4b" stroke-width="4" stroke-linejoin="round">
+    <use href="#star8" x="210" y="154.5" transform="translate(210 154.5) scale(.62) translate(-210 -154.5)"/>
+    <use href="#star8" x="210" y="404.5" transform="translate(210 404.5) scale(.62) translate(-210 -404.5)"/>
+  </g>
+
+  <!-- turquoise stars (corners inside frame) -->
+  <g fill="#27b6e8" stroke="#0b1f4b" stroke-width="3.5" stroke-linejoin="round">
+    <use href="#star8" x="58" y="58" transform="translate(58 58) scale(.42) translate(-58 -58)"/>
+    <use href="#star8" x="362" y="58" transform="translate(362 58) scale(.42) translate(-362 -58)"/>
+    <use href="#star8" x="58" y="502" transform="translate(58 502) scale(.42) translate(-58 -502)"/>
+    <use href="#star8" x="362" y="502" transform="translate(362 502) scale(.42) translate(-362 -502)"/>
+  </g>
+
+  <!-- small star dividers -->
+  <g fill="#f5a524" stroke="#0b1f4b" stroke-width="3" stroke-linejoin="round">
+    <use href="#star8" x="210" y="279.5" transform="translate(210 279.5) scale(.34) translate(-210 -279.5)"/>
+  </g>
+
+  <!-- lattice knobs -->
+  <g fill="#0b1f4b">
+    <circle cx="24" cy="24" r="5"/><circle cx="396" cy="24" r="5"/>
+    <circle cx="24" cy="536" r="5"/><circle cx="396" cy="536" r="5"/>
+  </g>
+
+  <!-- handle -->
+  <g transform="translate(352 300)">
+    <circle r="17" fill="#e7d3a1" stroke="#0b1f4b" stroke-width="4"/>
+    <circle r="8" fill="none" stroke="#0b1f4b" stroke-width="4"/>
+  </g>
+</svg>

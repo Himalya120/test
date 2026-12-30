@@ -1,0 +1,11 @@
+/* حنیف — سازگاری پیام‌های فلش و فرم‌ها در صفحات طراحی تأییدشده */
+.flash-wrap{position:fixed;top:88px;inset-inline:16px;z-index:70;display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none}
+.flash-wrap .flash,.auth-card .flash{pointer-events:auto;max-width:560px;width:auto;margin:0;border-radius:14px;padding:10px 16px;font-size:13.5px;font-weight:700;box-shadow:0 14px 34px -14px rgba(8,22,70,.4)}
+.flash.success{background:#e6f7f0;color:#0f7a56;border:1px solid #b8e6d5}
+.flash.error{background:#fdecec;color:#b91c1c;border:1px solid #f7c5c5}
+.flash.info{background:#e8f0ff;color:#1e40af;border:1px solid #c7d9fb}
+.btn--soft{color:var(--blue);background:var(--blue-soft);border-color:#c7d9fb}
+.chat-body.is-live .home-msg-col{display:flex;flex-direction:column;gap:3px;min-width:0;max-width:100%}
+.chat-body.is-live .home-msg-name{font-size:10.5px;font-weight:800;color:#bcd0ff;padding-inline-start:4px}
+.chat-body.is-live .msg p{white-space:normal;overflow-wrap:anywhere}
+.chat-body.is-live .home-msg-media{display:block;max-width:170px;max-height:170px;border-radius:12px;object-fit:cover;margin-bottom:4px}
